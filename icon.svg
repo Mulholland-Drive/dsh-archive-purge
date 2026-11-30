@@ -1,0 +1,14 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M6 10.5a2.5 2.5 0 0 1 2.5-2.5h8.5l4 4v3" stroke="#8A93A6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M6 10.5v15a2.5 2.5 0 0 0 2.5 2.5h8.5" stroke="#8A93A6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M11.5 17.5h5M11.5 20.5h5M11.5 23.5h5" stroke="#B4BBC8" stroke-width="1.9" stroke-linecap="round" />
+  <path d="M30 13.2v2" stroke="url(#archive-purge-trash)" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M26.4 15.2h7.2" stroke="url(#archive-purge-trash)" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M27 15.2l.55 12.9a1.95 1.95 0 0 0 1.95 1.9 1.95 1.95 0 0 0 1.95-1.9L32 15.2" stroke="url(#archive-purge-trash)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <defs>
+    <linearGradient id="archive-purge-trash" x1="26.4" y1="13.2" x2="33.6" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF8A82" />
+      <stop offset="1" stop-color="#E5484D" />
+    </linearGradient>
+  </defs>
+</svg>

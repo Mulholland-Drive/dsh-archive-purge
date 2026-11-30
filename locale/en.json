@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Archived session purge",
+    "description": "Permanently delete archived sessions: stored logs, projection cache records, and workspace archive entries. Right-click an archived session in the sidebar and choose Delete permanently, or use the archive_purge tool with its dry-run preview. Install: clone this repository, then pick its directory in DSH's Plugins → Add plugin and restart DSH.",
+    "detail": "docs/DETAIL.md"
+  }
+}
