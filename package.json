@@ -4,6 +4,14 @@
   "description": "Permanently delete archived DeepSeek Harness sessions: their stored logs, projection cache, and workspace entries. Install by cloning the repo and adding its directory in DSH's Plugins → Add plugin.",
   "type": "module",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mulholland-Drive/dsh-archive-purge.git"
+  },
+  "homepage": "https://github.com/Mulholland-Drive/dsh-archive-purge#readme",
+  "bugs": {
+    "url": "https://github.com/Mulholland-Drive/dsh-archive-purge/issues"
+  },
   "keywords": [
     "deepseek-harness",
     "dsh",
